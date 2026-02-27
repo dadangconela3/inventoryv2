@@ -1,0 +1,2 @@
+HTTP Status: 404
+Raw Response: {"code":"PGRST202","details":"Searched for the function public.fn_adjust_stock with parameters p_created_by, p_item_id, p_notes, p_target_quantity or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":null,"message":"Could not find the function public.fn_adjust_stock(p_created_by, p_item_id, p_notes, p_target_quantity) in the schema cache"}
